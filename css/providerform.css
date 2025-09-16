@@ -1,0 +1,67 @@
+/* National ID and Trade License Input Styling */
+.national-id-input,
+.trade-license-input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+    background-color: #fff;
+}
+
+.national-id-input:focus,
+.trade-license-input:focus {
+    border-color: #4CAF50;
+    outline: none;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.2);
+}
+
+.national-id-input::placeholder,
+.trade-license-input::placeholder {
+    color: #999;
+}
+
+/* Label styling for these inputs */
+.national-id-label,
+.trade-license-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Error state styling */
+.national-id-input.error,
+.trade-license-input.error {
+    border-color: #dc3545;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: -15px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* Input group styling for better organization */
+.input-group {
+    margin-bottom: 20px;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    .national-id-input,
+    .trade-license-input {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    
+    .national-id-label,
+    .trade-license-label {
+        font-size: 13px;
+    }
+} 

@@ -1,0 +1,377 @@
+/* Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #121212;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Layout */
+.page-container {
+  display: flex;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.sidebar {
+  background-color: #1e1e1e;
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border: 1px solid #2a2a2a;
+}
+
+.main-content {
+  flex-grow: 1;
+  width: calc(100% - 330px);
+  position: relative;
+  min-height: 300px;
+}
+
+/* Filter Section */
+.filter-title {
+  color: #d4af37;
+  border-bottom: 1px solid #333;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+
+.car-selection {
+  background-color: #252525;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  border: 1px solid #333;
+}
+
+.car-select-group {
+  flex: 1;
+  min-width: 200px;
+}
+
+.car-select-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #d4af37;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.car-select-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #3a3a3a;
+  background-color: #2a2a2a;
+  color: white;
+  font-size: 0.95rem;
+  transition: border-color 0.3s;
+}
+
+.car-select-group select:focus {
+  outline: none;
+  border-color: #d4af37;
+}
+
+.filter-group {
+  margin-bottom: 25px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #d4af37;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.filter-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #3a3a3a;
+  background-color: #2a2a2a;
+  color: white;
+  font-size: 0.95rem;
+  transition: border-color 0.3s;
+}
+
+.filter-group select:focus {
+  outline: none;
+  border-color: #d4af37;
+}
+
+.checkbox-group, .radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.checkbox-label, .radio-label {
+  display: flex;
+  align-items: center;
+  color: #e0e0e0;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.checkbox-label:hover, .radio-label:hover {
+  color: #d4af37;
+}
+
+.checkbox-label input, .radio-label input {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.no-categories {
+  color: #999;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+/* Buttons */
+.apply-filters, .reset-filters {
+  background-color: #d4af37;
+  color: #121212;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.apply-filters:hover {
+  background-color: #c19b2e;
+  transform: translateY(-2px);
+}
+
+.reset-filters {
+  background-color: #333;
+  color: #e0e0e0;
+  margin-top: 8px;
+}
+
+.reset-filters:hover {
+  background-color: #444;
+  transform: translateY(-2px);
+}
+
+/* Provider Grid */
+.results-title {
+  color: #d4af37;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.provider-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 600px;
+  height: 400px;
+}
+
+.provider-card {
+  background-color: #1e1e1e;
+  color: white;
+  border: 1px solid #2a2a2a;
+  padding: 25px;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.provider-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  border-color: #d4af37;
+}
+
+/* Provider Card Content */
+.store-name {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #d4af37;
+  margin-bottom: 8px;
+}
+
+.business-type {
+  font-style: italic;
+  color: #aaa;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.service-name {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #e0e0e0;
+}
+
+.service-price {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.provider-info {
+  margin: 15px 0;
+  padding: 15px 0;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+.provider-info p {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.provider-info i {
+  width: 20px;
+  margin-right: 12px;
+  color: #d4af37;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.book-button, .add-to-cart-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  flex: 1;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.book-button {
+  background-color: #d4af37;
+  color: #121212;
+}
+
+.book-button:hover {
+  background-color: #c19b2e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(210, 175, 55, 0.2);
+}
+
+.add-to-cart-btn {
+  background-color: #333;
+  color: #e0e0e0;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #3a3a3a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* No Services Found */
+.no-services-found {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+  padding: 40px;
+  border: 2px solid #d4af37;
+  border-radius: 12px;
+  background-color: rgba(30, 30, 30, 0.9);
+  color: #d4af37;
+  font-size: 1.2rem;
+}
+
+.no-services-found i {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  display: block;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1200px) {
+  .page-container {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    width: 100%;
+    position: static;
+    margin-bottom: 30px;
+  }
+  
+  .main-content {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .provider-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .car-selection {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+  
+  .book-button, .add-to-cart-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+  
+  .sidebar {
+    padding: 20px;
+  }
+  
+  .provider-card {
+    padding: 20px;
+  }
+}

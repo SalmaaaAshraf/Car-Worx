@@ -1,0 +1,247 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    padding-top: 0%;
+}
+.logo{
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    margin-top: 0;
+    padding-top: 10px ;
+    padding-left: 28px;
+}
+
+.dropdown-container {
+    margin: 20px auto;
+    width: 300px;
+    text-align: left;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 17px;
+    background-color: rgb(240, 240, 240);
+    color: black;
+    outline: none;
+    transition: 1s;
+}
+
+
+
+
+label {
+    
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.container{
+    background: whitesmoke;
+    color: black;
+  width: 400px;
+  margin-left: 2px;
+  width: 350px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+  padding: 10px;
+  opacity: 0;
+  animation: fadeIn 1.1s ease-in-out;
+}
+
+.contain{
+    background: whitesmoke;
+    color: black;
+    width: 400px;
+    padding: 10px;
+    border-radius: 15px;
+    animation: fadeIn 1.1s ease-in-out;
+}
+
+.cont{
+    padding: 10px;
+    background: whitesmoke;
+    color: black;
+    width: 400px;
+    border-radius: 15px;
+    animation: fadeIn 1.1s ease-in-out;
+}
+
+.slide-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+@keyframes slideFadeIn {
+from {
+opacity: 0;
+transform: translateX(100px);
+}
+to {
+opacity: 1;
+transform: translateX(0);
+}
+}
+@keyframes fadeIn {
+0% { opacity: 0; transform: translateY(20px); }
+100% { opacity: 1; transform: translateY(0); }
+}
+.title {
+
+margin-right: 80px;
+animation: fadeIn 1.1s ease-in-out;
+}
+
+
+
+
+
+.progress-container {
+width: 100%;
+background: rgba(255, 255, 255, 0.1);
+height: 10px;
+border-radius: 5px;
+margin-top: 20px;
+overflow: hidden;
+animation: fadeIn 1s ease-in-out;
+}
+
+.progress-bar {
+width: 0%;
+height: 10px;
+background: linear-gradient(to right, #a8a8a5, #ffffff);
+transition: width 0.5s ease-in-out;
+
+}
+/* Modal Styling */
+.modal {
+display: none;
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+background: rgba(10, 15, 44, 0.9);
+color: white;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+box-shadow: 0 0 15px rgba(255, 204, 0, 0.5);
+width: 350px;
+z-index: 1000;
+}
+
+.modal-content {
+padding: 20px;
+border-radius: 10px;
+}
+
+.modal button {
+margin-top: 10px;
+background: #ffcc00;
+border: none;
+padding: 10px 20px;
+font-size: 16px;
+cursor: pointer;
+border-radius: 5px;
+color: black;
+}
+
+.modal button:hover {
+background: #ff9900;
+}
+
+
+.car-details{
+display: flex;
+justify-content: space-between;
+}
+.date-container {
+background: rgba(255, 255, 255, 0.1);
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+backdrop-filter: blur(10px);
+-webkit-backdrop-filter: blur(10px);
+text-align: center;
+color: white;
+width: 280px;
+}
+
+/* Label Styling */
+.date-container label {
+font-size: 18px;
+display: block;
+margin-bottom: 10px;
+}
+
+/* Custom Date Input */
+input[type="date"] {
+background: #cccaca;
+border: none;
+padding: 12px;
+border-radius: 8px;
+font-size: 16px;
+color: black;
+font-family: 'Times New Roman', Times, serif;
+outline: none;
+width: 100%;
+text-align: center;
+cursor: pointer;
+transition: all 0.3s ease-in-out;
+}
+
+/* Hide the default arrow icon */
+input[type="date"]::-webkit-inner-spin-button,
+input[type="date"]::-webkit-clear-button {
+display: none;
+}
+
+/* Customizing the Calendar Icon */
+input[type="date"]::-webkit-calendar-picker-indicator {
+filter: invert(1);
+cursor: pointer;
+transition: 0.3s;
+}
+
+/* Hover Effect */
+input[type="date"]:hover {
+
+transform: scale(1.05);
+}
+
+.next-container {
+text-align: right;
+margin-top: 20px;
+padding-right:20px; /* Adds some spacing from the edge */
+}
+.next-button{
+width: 125px;
+height: 55px;
+background-color: white;
+color: black;
+font-family: 'Times New Roman', Times, serif;
+font-size: 17px;
+font-weight: bold;
+border: none ;
+border-radius: 8px;
+margin-top: 6px;
+
+cursor: pointer;
+animation: fadeIn 1s ease-in-out;
+transition: transform 0.3s ease;
+
+}
+
+.next-button:hover{
+transform: scale(1.1);
+}

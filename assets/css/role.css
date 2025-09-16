@@ -1,0 +1,313 @@
+ * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+  }
+
+  #navbar {
+    margin-bottom: 20px;
+  }
+
+  .page-container {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 30px;
+    align-items: flex-start;
+  }
+
+  .sidebar {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    width: 280px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 20px;
+  }
+
+  .main-content {
+    flex-grow: 1;
+    width: calc(100% - 310px);
+    position: relative;
+    min-height: 300px;
+  }
+
+  /* Fixed Provider Grid - Now properly fills the row */
+  .provider-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;
+  }
+
+  .provider-card {
+    background-color: rgb(24, 23, 23);
+    color: white;
+    border: 2px solid #1c1c1c;
+    padding: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    min-width: 0; /* Fixes flexbox overflow issues */
+  }
+
+  .provider-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  }
+
+  /* Filter Section */
+  .car-selection {
+    background-color: rgb(40, 40, 40);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    border: 1px solid #333;
+  }
+
+  .car-select-group {
+    flex: 1;
+    min-width: 200px;
+  }
+
+  .car-select-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #d4af37;
+    font-weight: bold;
+  }
+
+  /* Input styling - Black with yellow border */
+  .car-select-group select,
+  .filter-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #d4af37;
+    background-color: #000;
+    color: white;
+  }
+
+  .filter-group {
+    margin-bottom: 20px;
+  }
+
+  .filter-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #d4af37;
+  }
+
+  button {
+    background-color: #d4af37;
+    color: black;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  button:hover {
+    background-color: #f1c40f;
+  }
+
+  /* Checkbox and radio styling */
+  .filter-group label input[type="checkbox"],
+  .filter-group label input[type="radio"] {
+    margin-right: 8px;
+    accent-color: #d4af37;
+  }
+
+  /* Provider Card Content */
+  .provider-info {
+    margin: 15px 0;
+    padding: 15px 0;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+  }
+
+  .provider-info p {
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .provider-info i {
+    width: 20px;
+    margin-right: 10px;
+    color: #d4af37;
+    flex-shrink: 0;
+  }
+
+  .action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .action-buttons a {
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    min-width: 0; /* Fixes flexbox overflow issues */
+  }
+
+  .action-buttons i {
+    margin-right: 5px;
+    flex-shrink: 0;
+  }
+
+  .store-name {
+    font-weight: bold;
+    font-size: 20px;
+    color: #d4af37;
+    margin-bottom: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .business-type {
+    font-style: italic;
+    color: #aaa;
+    margin-bottom: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* No Services Found */
+  .no-services-found {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+    padding: 30px;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    background-color: rgba(24, 23, 23, 0.8);
+    color: #d4af37;
+    font-size: 1.2rem;
+  }
+
+  .no-services-found i {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    display: block;
+  }
+
+  /* Button Styles */
+  .book-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    flex: 1;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    background-color: #d4af37;
+    color: #121212;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .book-button:hover {
+    background-color: #c19b2e;
+    transform: translateY(-2px);
+  }
+
+  .book-button i {
+    margin-right: 8px;
+    flex-shrink: 0;
+  }
+
+  .add-to-cart-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    flex: 1;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    background-color: #c19b2e;
+    color: white;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .add-to-cart-btn:hover {
+    background-color: #c19b2e;
+    transform: translateY(-2px);
+  }
+
+  .add-to-cart-btn i {
+    margin-right: 8px;
+    flex-shrink: 0;
+  }
+
+  /* Responsive Adjustments */
+  @media (max-width: 1024px) {
+    .page-container {
+      flex-direction: column;
+    }
+    
+    .sidebar {
+      width: 100%;
+      position: static;
+    }
+    
+    .main-content {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .provider-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .action-buttons {
+      flex-direction: column;
+    }
+    
+    .book-button, .add-to-cart-btn {
+      width: 100%;
+    }
+  }
